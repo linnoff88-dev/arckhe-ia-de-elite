@@ -8,7 +8,7 @@ Elite AI is a guide to the 7 habits that separate people who really use AI from 
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-ia-de-elite/
 
 ## The 7 habits
 
@@ -37,7 +37,7 @@ kit/
 ## Quick start
 
 ```bash
-git clone https://github.com/linnoff88-dev/ia-de-elite.git && cd ia-de-elite
+git clone https://github.com/linnoff88-dev/arckhe-ia-de-elite.git && cd ia-de-elite
 bash kit/testes/rodar.sh                          # 30 ok · 0 falha(s)
 python3 kit/scripts/reuniao.py --simular --saida teste-reuniao
 bash kit/instalar.sh --dry-run                    # then without --dry-run

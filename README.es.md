@@ -8,7 +8,7 @@ IA de Élite es una guía con los 7 hábitos que separan a quien usa la IA de ve
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-ia-de-elite/
 
 ## Los 7 hábitos
 
@@ -37,7 +37,7 @@ kit/
 ## Inicio rápido
 
 ```bash
-git clone https://github.com/linnoff88-dev/ia-de-elite.git && cd ia-de-elite
+git clone https://github.com/linnoff88-dev/arckhe-ia-de-elite.git && cd ia-de-elite
 bash kit/testes/rodar.sh                          # 30 ok · 0 falha(s)
 python3 kit/scripts/reuniao.py --simular --saida teste-reuniao
 bash kit/instalar.sh --dry-run                    # después sin --dry-run

@@ -22,7 +22,7 @@ Hábito 3 do IA de Elite: em vez de mais texto, uma visualizaçêo.
 
 ## Regras de visual
 
-- Fundo escuro (`#0c0c10`), texto claro, um acento só (amarelo `#FACC15`).
+- Fundo escuro (`#0a0a14`), texto claro, um acento só (amarelo `#FACC15`).
 - Fonte do sistema ou Inter; letra de leitura nunca menor que 14px.
 - Cor nunca carrega informaçêo sozinha: sempre rótulo ou valor junto.
 - Sem dado inventado: se o material nêo tem o número, nêo desenhe o número.
