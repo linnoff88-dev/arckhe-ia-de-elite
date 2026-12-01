@@ -1,8 +1,8 @@
 # ê°Å¸Â§Â  IA de Elite ê¢â¬â 7 hêÂ¡bitos de quem usa IA no topo
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -59,6 +59,6 @@ Aberto e grêÂ¡tis êÂ· licenêÂ§a MIT êÂ· [ARCKHê AI](https
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
