@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![IA de Elite](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-de-elite/guia/)
+[![IA de Elite](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-de-elite/guia/index.html)
 
 ## O que é
 
@@ -48,4 +48,4 @@ bash kit/instalar.sh --dry-run                    # depois sem --dry-run
 - **reuniao.py**: áudio/vídeo (ou .txt/.srt) → `transcricao.txt`, `ata.md`, `tarefas.md`. Transcreve **no seu computador** com faster-whisper (`pip install faster-whisper`). A ata sai pelo `claude -p` (assinatura do Claude Code), pelo Ollama local ou como prompt para colar em qualquer chat (`--motor prompt`). Nunca chama API paga.
 - **ditado.sh** (Linux): grava, transcreve local e copia o texto. Windows: `Win + H`. macOS: `Fn` duas vezes.
 
-Aberto e grátis · licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-de-elite)
+Aberto e grátis · licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-de-elite/guia/index.html)
