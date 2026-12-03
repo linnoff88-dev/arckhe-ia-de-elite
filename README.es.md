@@ -46,4 +46,4 @@ bash kit/instalar.sh --dry-run                    # después sin --dry-run
 - **reuniao.py**: audio/video (o .txt/.srt) → `transcricao.txt`, `ata.md`, `tarefas.md`. Transcribe **en tu computadora** con faster-whisper (`pip install faster-whisper`). El acta sale por `claude -p` (suscripción de Claude Code), por Ollama local o como prompt para pegar en cualquier chat (`--motor prompt`). Nunca llama a una API de pago.
 - **ditado.sh** (Linux): graba, transcribe en local y copia el texto. Windows: `Win + H`. macOS: `Fn` dos veces.
 
-Abierto y gratuito · licencia MIT · [ARCKHÉ AI](https://ARCKHÉ AI)
+Abierto y gratuito · licencia MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
